@@ -164,6 +164,14 @@ Clean it however you like downstream.
 
 Current snapshot: pulled from UDISE+ in late 2026, reflecting data current as of the 2024-25 academic year.
 
+## Related datasets
+
+Part of a family of open India datasets. Every school record here carries LGD codes, so it joins cleanly to the others.
+
+- **[india-lgd](https://github.com/ashutoshsinghai/india-lgd)** — the Local Government Directory as a single SQLite file: every district, taluk, block, village, GP & ward (3.6M rows). Resolves the admin codes attached to each school.
+- **[india-pincodes](https://github.com/ashutoshsinghai/india-pincodes)** — India Post pincode directory (165,627 offices) with the same admin codes, letting you look up schools near a pincode.
+- **[india-boundaries](https://github.com/ashutoshsinghai/india-boundaries)** — administrative boundary polygons, state by state, from bharatlas. Useful for mapping these schools geographically.
+
 ## Licence
 
 - **Dataset layout, schema and consolidated distribution:** [Creative Commons Attribution 4.0 International (CC-BY-4.0)](LICENSE).
