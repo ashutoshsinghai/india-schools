@@ -1,0 +1,171 @@
+<div align="center">
+
+# india-schools
+
+### Every school in India, in one place, ready to download.
+
+**1,739,914 schools across 40 states and union territories, consolidated from the UDISE+ public directory. One JSON record per school, with coordinates where UDISE itself reports them. Nothing invented, nothing corrected — raw names preserved exactly as the directory has them.**
+
+[![Data: CC-BY-4.0](https://img.shields.io/badge/data-CC--BY--4.0-blue.svg)](LICENSE) [![Schools: 1.74M](https://img.shields.io/badge/schools-1.74M-green.svg)](#coverage) [![States: 40](https://img.shields.io/badge/states-40-green.svg)](#coverage) [![Format: JSON](https://img.shields.io/badge/format-JSON-blue.svg)](#file-shape)
+
+**[Download](#download)** &nbsp;·&nbsp; **[Schema](#school-record-schema)** &nbsp;·&nbsp; **[Coverage](#coverage)** &nbsp;·&nbsp; **[Credits](#credits)**
+
+</div>
+
+---
+
+## Why this exists
+
+If you want to do anything with India's schools — map them, count them, build an app against them, cross-check a student's school from an ID — the authoritative source is **UDISE+**, published by the Ministry of Education. But UDISE+ gives you one page at a time, behind a captcha, scoped to one district. There is no bulk download.
+
+This repository is that bulk download. All 1.74 million schools, in one layout, published as a single release you can `curl`.
+
+- **All of India in one shape.** Same JSON record for every school, whether it's in Delhi or the Andamans.
+- **Nothing rewritten.** School names, village names and addresses are kept exactly as UDISE records them — including the typos and abbreviations. Clean it downstream to your taste.
+- **Exact coordinates where UDISE has them.** About **45%** of schools carry real lat/lng; the rest are `null`. We never fabricate a point.
+- **One record per school.** A central-body school (APS, KV, NV) is filed under its real geographic district by pincode, so it shows up where you look for it on a map.
+
+## Download
+
+The dataset lives on **[GitHub Releases](https://github.com/ashutoshsinghai/india-schools/releases/latest)**, not in the repo tree — it's about 2.7 GB uncompressed.
+
+Two tiers per release:
+
+| Tier | Asset | When you want this |
+|---|---|---|
+| All-India | `india-schools-all.zip` | You want the whole country in one shot |
+| Per state | `<state-slug>.zip`, e.g. `karnataka.zip` | You only need one state — from a few MB to ~60 MB |
+
+**One state:**
+
+```bash
+curl -L -o karnataka.zip \
+  https://github.com/ashutoshsinghai/india-schools/releases/latest/download/karnataka.zip
+unzip karnataka.zip
+```
+
+**Everything:**
+
+```bash
+curl -L -o india-schools-all.zip \
+  https://github.com/ashutoshsinghai/india-schools/releases/latest/download/india-schools-all.zip
+unzip india-schools-all.zip
+```
+
+**Scripted download** — every asset is listed in [`manifest.csv`](manifest.csv) with its school count, valid-coord percentage, byte size and SHA-256:
+
+```bash
+curl -sL https://raw.githubusercontent.com/ashutoshsinghai/india-schools/main/manifest.csv
+```
+
+After extracting any zip, the tree is the same regardless of tier:
+
+```
+<state-slug>/
+  <district-slug>.json
+```
+
+## States
+
+Every state has its own folder with a README (download link + district table):
+
+[Andaman & Nicobar](andaman-nicobar-islands/) · [Andhra Pradesh](andhra-pradesh/) · [Arunachal Pradesh](arunachal-pradesh/) · [Assam](assam/) · [Bihar](bihar/) · [Chandigarh](chandigarh/) · [Chhattisgarh](chhattisgarh/) · [Dadra & Nagar Haveli and Daman & Diu](dadra-nagar-haveli-and-daman-diu/) · [Delhi](delhi/) · [Goa](goa/) · [Gujarat](gujarat/) · [Haryana](haryana/) · [Himachal Pradesh](himachal-pradesh/) · [Jammu & Kashmir](jammu-kashmir/) · [Jharkhand](jharkhand/) · [Karnataka](karnataka/) · [Kerala](kerala/) · [Ladakh](ladakh/) · [Lakshadweep](lakshadweep/) · [Madhya Pradesh](madhya-pradesh/) · [Maharashtra](maharashtra/) · [Manipur](manipur/) · [Meghalaya](meghalaya/) · [Mizoram](mizoram/) · [Nagaland](nagaland/) · [Odisha](odisha/) · [Puducherry](puducherry/) · [Punjab](punjab/) · [Rajasthan](rajasthan/) · [Sikkim](sikkim/) · [Tamil Nadu](tamilnadu/) · [Telangana](telangana/) · [Tripura](tripura/) · [Uttar Pradesh](uttar-pradesh/) · [Uttarakhand](uttarakhand/) · [West Bengal](west-bengal/)
+
+**Central education societies:** [IAF EC Society](iaf-ec-society/) · [Kendriya Vidyalaya Sanghathan](kendriya-vidyalaya-sanghathan/) · [Navodaya Vidyalaya Samiti](navodaya-vidyalaya-samiti/) · [Navy Education Society](navy-education-society/)
+
+## File shape
+
+Each `<district-slug>.json` is a single JSON object:
+
+```json
+{
+  "httpStatus": "OK",
+  "status": true,
+  "data": {
+    "content": [ { ...school record... }, ... ]
+  }
+}
+```
+
+## School record schema
+
+Every object inside `data.content` has the following fields (nulls allowed wherever UDISE itself doesn't populate the value):
+
+| Field | Type | What it is |
+|---|---|---|
+| `udiseschCode` | string | 11-digit UDISE school code — the primary key |
+| `schoolId` | int | UDISE internal id |
+| `schoolName` | string | Name exactly as UDISE records it |
+| `stateName` / `stateCd` / `stateId` | string / int | State |
+| `districtName` / `districtCd` / `districtId` | string / int | District |
+| `blockName` / `blockCd` / `blockId` | string / int | Development block |
+| `clusterName` / `clusterCd` / `clusterId` | string / int | Educational cluster |
+| `villageName` / `villWardCd` / `villageId` | string / int | Village or ward |
+| `pincode` | int | Postal pincode |
+| `address` | string | Street address, free-text |
+| `email` | string | Contact email (often null) |
+| `latitude` / `longitude` | float / null | Exact UDISE coordinates where available, else null |
+| `schCategoryId` / `schCatDesc` | int / string | Category — e.g. "Pr. with Up.Pr. Sec. and H.Sec." |
+| `schType` / `schTypeDesc` | int / string | Boys / Girls / Co-educational |
+| `schMgmtId` / `schMgmtDesc` | int / string | Management — Govt, Private Unaided, etc. |
+| `schBroadMgmtId` | int | Broad management grouping |
+| `schLocRuralUrban` / `schLocDesc` | int / string | Rural / Urban |
+| `classFrm` / `classTo` | int | Lowest and highest class served |
+| `schoolStatus` / `schoolStatusName` | int / string | Operational status |
+| `isOperational2018To19` … `isOperational2022To23` | int | Year-wise operational flags |
+| `lgdStateId` / `lgdblockId` / `lgdblockName` | id / string | LGD mapping where UDISE provides it |
+| `lgdvillageId` / `lgdvillName` | id / string | LGD village mapping |
+| `lgdurbanlocalbodyId` / `lgdurbanlocalbodyName` | id / string | LGD urban-local-body mapping |
+| `lgdwardId` / `lgdwardName` | id / string | LGD ward mapping |
+| `lgdpanchayatId` / `lgdvillpanchayatName` | id / string | LGD gram-panchayat mapping |
+| `schIdMerged` / `schMergedYear` | int | School-merge metadata (if the school was merged in UDISE) |
+| `sessionYear` / `yearId` | int | Reference academic year |
+| `lastmodifiedTime` | ISO string | When UDISE last touched this record |
+
+## Coverage
+
+**1,739,914 schools** across 40 state and union-territory folders. Every school has a unique `udiseschCode`; no duplicates, no blanks.
+
+Lat/lng is reported for **779,717 schools (~45%)**. The other 55% are `null` — UDISE doesn't have coordinates for them.
+
+Best-covered states by valid coords: Delhi (~92%), Tamil Nadu (88%), Gujarat (88%), Maharashtra (84%), Karnataka (83%).
+Worst: Jharkhand, Meghalaya, Tripura, Uttar Pradesh, Chhattisgarh (<15%).
+
+No records have `(0, 0)` or out-of-India coordinates — those were normalized to `null` because UDISE emits `(0, 0)` as a sentinel for "unknown".
+
+## What's **not** done
+
+So you know what you're getting:
+
+- **No spelling corrections.** `GRREN` stays `GRREN`. Name-cleaning on Indic-script school names is risky — real Urdu words (ISLAH), place names (SAKRI, KANAD), and operator-of-choice spellings (GURDEV vs GURUDEV) look like typos but aren't. Preserving UDISE verbatim is safer.
+- **No prefix stripping.** `GOVT PS KULIPOSI` stays as-is. The `GOVT` prefix carries structured info (management type) that would be lost.
+- **No centroid fallback.** Missing lat/lng stays `null`. A district-centroid "approximation" at Jharkhand's ~0% coverage would look like 50,000 schools all sitting at one point — misleading. Null is honest.
+
+Clean it however you like downstream.
+
+## Caveats
+
+- Free-text fields (`schoolName`, `villageName`, `address`) carry UDISE's own typos, abbreviations and mixed scripts. Normalize downstream.
+- Some records have null `stateId`/`districtId`/numeric IDs (about 0.1%) — the bonus schools picked up outside the main district plan. String names (`stateName`, `districtName`) are populated.
+- Historical year-wise operational flags reflect UDISE's state at the snapshot date.
+- Snapshot cadence: annual. Each snapshot is a new GitHub Release; older releases stay available.
+
+## Snapshot
+
+Current snapshot: pulled from UDISE+ in late 2026, reflecting data current as of the 2024-25 academic year.
+
+## Licence
+
+- **Dataset layout, schema and consolidated distribution:** [Creative Commons Attribution 4.0 International (CC-BY-4.0)](LICENSE).
+- **Underlying records:** from the UDISE+ public school directory. All rights to the underlying data remain with the **Ministry of Education, Government of India**.
+
+This repository is not affiliated with the Ministry of Education or any Government of India body.
+
+## Credits
+
+- **[UDISE+](https://udiseplus.gov.in)**, Ministry of Education, Government of India — the source directory that maintains every school record in India.
+
+**If you use this dataset, please cite:**
+
+> School data: UDISE+, Ministry of Education, Government of India
+> (https://udiseplus.gov.in). Consolidated layout: ashutoshsinghai/india-schools.
