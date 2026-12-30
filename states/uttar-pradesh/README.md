@@ -8,7 +8,7 @@ School-level data for **UTTAR PRADESH** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 75 | 327,059 | 22,245 (6.80%) |
+| 75 | 327,060 | 22,246 (6.80%) |
 
 ## Sample
 
@@ -33,7 +33,7 @@ states/uttar-pradesh/
 ```
 
 
-> This state's file also includes **217** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **218** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
@@ -109,7 +109,7 @@ states/uttar-pradesh/
 | HAMIRPUR (`hamirpur.json`) | 2,186 | 280 (12.8%) |
 | CHITRAKOOT (`chitrakoot.json`) | 1,960 | 892 (45.5%) |
 | SHRAWASTI (`shrawasti.json`) | 1,887 | 22 (1.2%) |
-| SHAMLI (`shamli.json`) | 1,792 | 45 (2.5%) |
+| SHAMLI (`shamli.json`) | 1,793 | 46 (2.6%) |
 | HAPUR (`hapur.json`) | 1,719 | 3 (0.2%) |
 | MAHOBA (`mahoba.json`) | 1,623 | 138 (8.5%) |
 | BAGHPAT (`baghpat.json`) | 1,573 | 15 (1.0%) |

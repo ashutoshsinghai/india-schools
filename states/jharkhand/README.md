@@ -8,7 +8,7 @@ School-level data for **JHARKHAND** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 24 | 50,047 | 16 (0.03%) |
+| 24 | 50,048 | 16 (0.03%) |
 
 ## Sample
 
@@ -33,7 +33,7 @@ states/jharkhand/
 ```
 
 
-> This state's file also includes **69** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **70** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
@@ -59,7 +59,7 @@ states/jharkhand/
 | JAMTARA (`jamtara.json`) | 1,244 | 0 (0.0%) |
 | SIMDEGA (`simdega.json`) | 1,242 | 0 (0.0%) |
 | KHUNTI (`khunti.json`) | 1,139 | 0 (0.0%) |
-| RAMGARH (`ramgarh.json`) | 1,122 | 0 (0.0%) |
+| RAMGARH (`ramgarh.json`) | 1,123 | 0 (0.0%) |
 | KODERMA (`koderma.json`) | 1,097 | 0 (0.0%) |
 | LOHARDAGA (`lohardaga.json`) | 811 | 0 (0.0%) |
 

@@ -8,7 +8,7 @@ School-level data for **DELHI** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 16 | 6,141 | 5,595 (91.11%) |
+| 16 | 6,146 | 5,597 (91.07%) |
 
 ## Sample
 
@@ -33,7 +33,7 @@ states/delhi/
 ```
 
 
-> This state's file also includes **63** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **68** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
@@ -43,17 +43,17 @@ states/delhi/
 | WEST B (`west-b.json`) | 584 | 538 (92.1%) |
 | SOUTH EAST (`south-east.json`) | 564 | 521 (92.4%) |
 | NORTH EAST II (`north-east-ii.json`) | 460 | 417 (90.7%) |
-| NORTH EAST I (`north-east-i.json`) | 451 | 410 (90.9%) |
+| NORTH EAST I (`north-east-i.json`) | 452 | 411 (90.9%) |
 | NORTH WEST B-I (`north-west-b-i.json`) | 419 | 379 (90.5%) |
 | NORTH (`north.json`) | 375 | 332 (88.5%) |
-| SOUTH (`south.json`) | 370 | 343 (92.7%) |
+| SOUTH (`south.json`) | 371 | 343 (92.5%) |
 | SOUTH WEST B-I (`south-west-b-i.json`) | 321 | 287 (89.4%) |
 | WEST A (`west-a.json`) | 283 | 258 (91.2%) |
 | NORTH WEST B-II (`north-west-b-ii.json`) | 283 | 267 (94.3%) |
 | SOUTH WEST B-II (`south-west-b-ii.json`) | 277 | 252 (91.0%) |
 | CENTRAL (`central.json`) | 237 | 200 (84.4%) |
 | SOUTH WEST A (`south-west-a.json`) | 219 | 191 (87.2%) |
-| NEW DELHI (`new-delhi.json`) | 89 | 80 (89.9%) |
+| NEW DELHI (`new-delhi.json`) | 92 | 81 (88.0%) |
 
 ## Schema
 

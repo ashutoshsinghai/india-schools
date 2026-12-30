@@ -8,7 +8,7 @@ School-level data for **ARUNACHAL PRADESH** — one file per district, inside a 
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 28 | 4,309 | 953 (22.12%) |
+| 28 | 4,310 | 953 (22.11%) |
 
 ## Sample
 
@@ -33,7 +33,7 @@ states/arunachal-pradesh/
 ```
 
 
-> This state's file also includes **38** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **39** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
@@ -52,7 +52,7 @@ states/arunachal-pradesh/
 | WEST SIANG (`west-siang.json`) | 151 | 2 (1.3%) |
 | TAWANG (`tawang.json`) | 145 | 96 (66.2%) |
 | SIANG (`siang.json`) | 141 | 0 (0.0%) |
-| UPPER SIANG (`upper-siang.json`) | 136 | 9 (6.6%) |
+| UPPER SIANG (`upper-siang.json`) | 137 | 9 (6.6%) |
 | LOWER DIBANG VALLEY (`lower-dibang-valley.json`) | 132 | 17 (12.9%) |
 | KAMLE (`kamle.json`) | 128 | 8 (6.2%) |
 | KEYI PANYOR (`keyi-panyor.json`) | 121 | 45 (37.2%) |

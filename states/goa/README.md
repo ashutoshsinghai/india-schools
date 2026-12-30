@@ -8,7 +8,7 @@ School-level data for **GOA** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 3 | 1,519 | 660 (43.45%) |
+| 3 | 1,521 | 661 (43.46%) |
 
 ## Sample
 
@@ -26,18 +26,18 @@ After unzipping, the tree is:
 
 ```
 states/goa/
-  north-goa.json   # 751 schools
+  north-goa.json   # 753 schools
   south-goa.json   # 509 schools
   kushavati.json   # 259 schools
 ```
 
 
-> This state's file also includes **8** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **10** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
-| NORTH GOA (`north-goa.json`) | 751 | 371 (49.4%) |
+| NORTH GOA (`north-goa.json`) | 753 | 372 (49.4%) |
 | SOUTH GOA (`south-goa.json`) | 509 | 130 (25.5%) |
 | KUSHAVATI (`kushavati.json`) | 259 | 159 (61.4%) |
 

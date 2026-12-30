@@ -8,7 +8,7 @@ School-level data for **ASSAM** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 35 | 75,582 | 27,981 (37.02%) |
+| 35 | 75,586 | 27,984 (37.02%) |
 
 ## Sample
 
@@ -33,7 +33,7 @@ states/assam/
 ```
 
 
-> This state's file also includes **92** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **96** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
@@ -49,7 +49,7 @@ states/assam/
 | KOKRAJHAR (`kokrajhar.json`) | 3,044 | 1,412 (46.4%) |
 | GOALPARA (`goalpara.json`) | 2,749 | 1,400 (50.9%) |
 | DHEMAJI (`dhemaji.json`) | 2,511 | 91 (3.6%) |
-| DIBRUGARH (`dibrugarh.json`) | 2,454 | 344 (14.0%) |
+| DIBRUGARH (`dibrugarh.json`) | 2,456 | 346 (14.1%) |
 | GOLAGHAT (`golaghat.json`) | 2,378 | 1,141 (48.0%) |
 | JORHAT (`jorhat.json`) | 2,137 | 701 (32.8%) |
 | TINSUKIA (`tinsukia.json`) | 2,054 | 981 (47.8%) |
@@ -63,9 +63,9 @@ states/assam/
 | BONGAIGAON (`bongaigaon.json`) | 1,715 | 1,038 (60.5%) |
 | BAKSA (`baksa.json`) | 1,644 | 458 (27.9%) |
 | BISWANATH (`biswanath.json`) | 1,642 | 969 (59.0%) |
-| CHIRANG (`chirang.json`) | 1,443 | 151 (10.5%) |
+| CHIRANG (`chirang.json`) | 1,444 | 152 (10.5%) |
 | HOJAI (`hojai.json`) | 1,424 | 217 (15.2%) |
-| KAMRUP-METRO (`kamrup-metro.json`) | 1,330 | 890 (66.9%) |
+| KAMRUP-METRO (`kamrup-metro.json`) | 1,331 | 890 (66.9%) |
 | WEST KARBI ANGLONG (`west-karbi-anglong.json`) | 1,138 | 470 (41.3%) |
 | DIMA HASAO (`dima-hasao.json`) | 1,126 | 839 (74.5%) |
 | TAMULPUR (`tamulpur.json`) | 1,052 | 140 (13.3%) |

@@ -8,7 +8,7 @@ School-level data for **TAMILNADU** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 38 | 60,683 | 53,716 (88.52%) |
+| 38 | 60,688 | 53,721 (88.52%) |
 
 ## Sample
 
@@ -33,7 +33,7 @@ states/tamilnadu/
 ```
 
 
-> This state's file also includes **55** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **60** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
@@ -58,7 +58,7 @@ states/tamilnadu/
 | DHARMAPURI (`dharmapuri.json`) | 1,653 | 1,582 (95.7%) |
 | SIVAGANGAI (`sivagangai.json`) | 1,641 | 1,562 (95.2%) |
 | CHENGALPATTU (`chengalpattu.json`) | 1,599 | 1,457 (91.1%) |
-| TIRUNELVELI (`tirunelveli.json`) | 1,564 | 1,482 (94.8%) |
+| TIRUNELVELI (`tirunelveli.json`) | 1,566 | 1,484 (94.8%) |
 | RAMANATHAPURAM (`ramanathapuram.json`) | 1,547 | 162 (10.5%) |
 | NAMAKKAL (`namakkal.json`) | 1,408 | 1,320 (93.8%) |
 | VELLORE (`vellore.json`) | 1,323 | 1,238 (93.6%) |
@@ -66,7 +66,7 @@ states/tamilnadu/
 | TIRUVARUR (`tiruvarur.json`) | 1,295 | 1,264 (97.6%) |
 | KANNIYAKUMARI (`kanniyakumari.json`) | 1,262 | 1,207 (95.6%) |
 | KALLAKURICHI (`kallakurichi.json`) | 1,185 | 1,117 (94.3%) |
-| RANIPET (`ranipet.json`) | 1,100 | 1,049 (95.4%) |
+| RANIPET (`ranipet.json`) | 1,103 | 1,052 (95.4%) |
 | KARUR (`karur.json`) | 1,089 | 1,018 (93.5%) |
 | TIRUPATHUR (`tirupathur.json`) | 1,019 | 990 (97.2%) |
 | THENI (`theni.json`) | 971 | 865 (89.1%) |

@@ -8,7 +8,7 @@ School-level data for **MAHARASHTRA** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 36 | 116,949 | 97,887 (83.70%) |
+| 36 | 116,951 | 97,887 (83.70%) |
 
 ## Sample
 
@@ -27,19 +27,19 @@ After unzipping, the tree is:
 ```
 states/maharashtra/
   pune.json   # 8,101 schools
-  nashik.json   # 5,939 schools
+  nashik.json   # 5,941 schools
   ahilyanagar.json   # 5,570 schools
   … (33 more files)
 ```
 
 
-> This state's file also includes **112** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **114** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
 | PUNE (`pune.json`) | 8,101 | 7,002 (86.4%) |
-| NASHIK (`nashik.json`) | 5,939 | 4,937 (83.1%) |
+| NASHIK (`nashik.json`) | 5,941 | 4,937 (83.1%) |
 | AHILYANAGAR (`ahilyanagar.json`) | 5,570 | 5,260 (94.4%) |
 | THANE (`thane.json`) | 5,285 | 4,556 (86.2%) |
 | CHHATRAPATI SAMBHAJINAGAR (`chhatrapati-sambhajinagar.json`) | 5,099 | 3,076 (60.3%) |

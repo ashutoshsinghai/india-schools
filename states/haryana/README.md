@@ -8,7 +8,7 @@ School-level data for **HARYANA** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 23 | 25,248 | 19,447 (77.02%) |
+| 23 | 25,250 | 19,447 (77.02%) |
 
 ## Sample
 
@@ -33,7 +33,7 @@ states/haryana/
 ```
 
 
-> This state's file also includes **63** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **65** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
@@ -42,7 +42,7 @@ states/haryana/
 | KARNAL (`karnal.json`) | 1,419 | 1,262 (88.9%) |
 | SONIPAT (`sonipat.json`) | 1,384 | 1,227 (88.7%) |
 | YAMUNANAGAR (`yamunanagar.json`) | 1,369 | 1,270 (92.8%) |
-| GURUGRAM (`gurugram.json`) | 1,322 | 432 (32.7%) |
+| GURUGRAM (`gurugram.json`) | 1,323 | 432 (32.7%) |
 | SIRSA (`sirsa.json`) | 1,247 | 890 (71.4%) |
 | BHIWANI (`bhiwani.json`) | 1,238 | 1,161 (93.8%) |
 | PALWAL (`palwal.json`) | 1,211 | 805 (66.5%) |
@@ -58,7 +58,7 @@ states/haryana/
 | FATEHABAD (`fatehabad.json`) | 979 | 865 (88.4%) |
 | JHAJJAR (`jhajjar.json`) | 951 | 613 (64.5%) |
 | ROHTAK (`rohtak.json`) | 860 | 807 (93.8%) |
-| PANCHKULA (`panchkula.json`) | 610 | 560 (91.8%) |
+| PANCHKULA (`panchkula.json`) | 611 | 560 (91.7%) |
 | CHARKHI DADRI (`charkhi-dadri.json`) | 553 | 524 (94.8%) |
 | HANSI (`hansi.json`) | 379 | 330 (87.1%) |
 

@@ -8,7 +8,7 @@ School-level data for **GUJARAT** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 34 | 57,993 | 51,039 (88.01%) |
+| 34 | 57,995 | 51,039 (88.01%) |
 
 ## Sample
 
@@ -33,7 +33,7 @@ states/gujarat/
 ```
 
 
-> This state's file also includes **90** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **92** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
@@ -58,8 +58,8 @@ states/gujarat/
 | CHHOTAUDEPUR (`chhotaudepur.json`) | 1,544 | 1,496 (96.9%) |
 | SURENDRANAGAR (`surendranagar.json`) | 1,531 | 1,378 (90.0%) |
 | BHARUCH (`bharuch.json`) | 1,516 | 1,353 (89.2%) |
-| GANDHINAGAR (`gandhinagar.json`) | 1,495 | 1,305 (87.3%) |
-| JAMNAGAR (`jamnagar.json`) | 1,483 | 1,259 (84.9%) |
+| GANDHINAGAR (`gandhinagar.json`) | 1,496 | 1,305 (87.2%) |
+| JAMNAGAR (`jamnagar.json`) | 1,484 | 1,259 (84.8%) |
 | AMRELI (`amreli.json`) | 1,404 | 1,191 (84.8%) |
 | PATAN (`patan.json`) | 1,277 | 1,209 (94.7%) |
 | NAVSARI (`navsari.json`) | 1,170 | 1,054 (90.1%) |

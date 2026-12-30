@@ -8,7 +8,7 @@ School-level data for **JAMMU & KASHMIR** — one file per district, inside a zi
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 20 | 29,970 | 23,376 (78.00%) |
+| 20 | 29,973 | 23,378 (78.00%) |
 
 ## Sample
 
@@ -33,7 +33,7 @@ states/jammu-kashmir/
 ```
 
 
-> This state's file also includes **68** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **71** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
@@ -50,7 +50,7 @@ states/jammu-kashmir/
 | DODA (`doda.json`) | 1,580 | 1,270 (80.4%) |
 | REASI (`reasi.json`) | 1,288 | 1,183 (91.8%) |
 | PULWAMA (`pulwama.json`) | 1,142 | 892 (78.1%) |
-| SRINAGAR (`srinagar.json`) | 1,066 | 702 (65.9%) |
+| SRINAGAR (`srinagar.json`) | 1,069 | 704 (65.9%) |
 | KULGAM (`kulgam.json`) | 1,065 | 681 (63.9%) |
 | RAMBAN (`ramban.json`) | 1,065 | 1,032 (96.9%) |
 | KISHTWAR (`kishtwar.json`) | 967 | 817 (84.5%) |

@@ -8,7 +8,7 @@ School-level data for **WEST BENGAL** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 24 | 100,993 | 65,363 (64.72%) |
+| 24 | 100,996 | 65,366 (64.72%) |
 
 ## Sample
 
@@ -33,7 +33,7 @@ states/west-bengal/
 ```
 
 
-> This state's file also includes **84** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **87** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
@@ -41,7 +41,7 @@ states/west-bengal/
 | NORTH TWENTY FOUR PARGANAS (`north-twenty-four-parganas.json`) | 7,681 | 5,774 (75.2%) |
 | SOUTH TWENTY FOUR PARGANAS (`south-twenty-four-parganas.json`) | 7,619 | 5,534 (72.6%) |
 | MURSHIDABAD (`murshidabad.json`) | 7,384 | 2,786 (37.7%) |
-| PASCHIM MEDINIPUR (`paschim-medinipur.json`) | 7,351 | 6,540 (89.0%) |
+| PASCHIM MEDINIPUR (`paschim-medinipur.json`) | 7,354 | 6,543 (89.0%) |
 | PURBA MEDINIPUR (`purba-medinipur.json`) | 6,871 | 5,650 (82.2%) |
 | BANKURA (`bankura.json`) | 5,329 | 4,401 (82.6%) |
 | PURULIYA (`puruliya.json`) | 5,151 | 1,707 (33.1%) |

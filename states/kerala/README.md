@@ -8,7 +8,7 @@ School-level data for **KERALA** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 14 | 17,341 | 4,491 (25.90%) |
+| 14 | 17,346 | 4,496 (25.92%) |
 
 ## Sample
 
@@ -28,21 +28,21 @@ After unzipping, the tree is:
 states/kerala/
   malappuram.json   # 1,997 schools
   kozhikode.json   # 1,687 schools
-  kannur.json   # 1,671 schools
+  kannur.json   # 1,672 schools
   … (11 more files)
 ```
 
 
-> This state's file also includes **53** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **58** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
 | MALAPPURAM (`malappuram.json`) | 1,997 | 722 (36.2%) |
 | KOZHIKODE (`kozhikode.json`) | 1,687 | 3 (0.2%) |
-| KANNUR (`kannur.json`) | 1,671 | 129 (7.7%) |
+| KANNUR (`kannur.json`) | 1,672 | 130 (7.8%) |
 | THIRUVANANTHAPURAM (`thiruvananthapuram.json`) | 1,488 | 277 (18.6%) |
-| ERNAKULAM (`ernakulam.json`) | 1,446 | 6 (0.4%) |
+| ERNAKULAM (`ernakulam.json`) | 1,450 | 10 (0.7%) |
 | KOLLAM (`kollam.json`) | 1,312 | 194 (14.8%) |
 | PALAKKAD (`palakkad.json`) | 1,306 | 257 (19.7%) |
 | THRISSUR (`thrissur.json`) | 1,298 | 814 (62.7%) |

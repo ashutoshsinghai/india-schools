@@ -8,7 +8,7 @@ School-level data for **PUDUCHERRY** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 4 | 871 | 778 (89.32%) |
+| 4 | 872 | 778 (89.22%) |
 
 ## Sample
 
@@ -28,19 +28,19 @@ After unzipping, the tree is:
 states/puducherry/
   pondicherry.json   # 607 schools
   karaikal.json   # 191 schools
-  yanam.json   # 37 schools
+  yanam.json   # 38 schools
   … (1 more files)
 ```
 
 
-> This state's file also includes **7** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **8** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
 | PONDICHERRY (`pondicherry.json`) | 607 | 537 (88.5%) |
 | KARAIKAL (`karaikal.json`) | 191 | 173 (90.6%) |
-| YANAM (`yanam.json`) | 37 | 36 (97.3%) |
+| YANAM (`yanam.json`) | 38 | 36 (94.7%) |
 | MAHE (`mahe.json`) | 36 | 32 (88.9%) |
 
 ## Schema

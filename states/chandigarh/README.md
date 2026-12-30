@@ -8,7 +8,7 @@ School-level data for **CHANDIGARH** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 1 | 243 | 128 (52.67%) |
+| 1 | 245 | 129 (52.65%) |
 
 ## Sample
 
@@ -26,16 +26,16 @@ After unzipping, the tree is:
 
 ```
 states/chandigarh/
-  chandigarh.json   # 243 schools
+  chandigarh.json   # 245 schools
 ```
 
 
-> This state's file also includes **7** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **9** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
-| CHANDIGARH (`chandigarh.json`) | 243 | 128 (52.7%) |
+| CHANDIGARH (`chandigarh.json`) | 245 | 129 (52.7%) |
 
 ## Schema
 

@@ -8,7 +8,7 @@ School-level data for **RAJASTHAN** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 41 | 118,909 | 47,927 (40.31%) |
+| 41 | 118,910 | 47,928 (40.31%) |
 
 ## Sample
 
@@ -33,7 +33,7 @@ states/rajasthan/
 ```
 
 
-> This state's file also includes **128** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **129** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
@@ -56,7 +56,7 @@ states/rajasthan/
 | NAGAUR (`nagaur.json`) | 2,839 | 1,135 (40.0%) |
 | CHITTORGARH (`chittorgarh.json`) | 2,762 | 1,848 (66.9%) |
 | BALOTRA (`balotra.json`) | 2,723 | 1,403 (51.5%) |
-| AJMER (`ajmer.json`) | 2,701 | 1,421 (52.6%) |
+| AJMER (`ajmer.json`) | 2,702 | 1,422 (52.6%) |
 | TONK (`tonk.json`) | 2,699 | 117 (4.3%) |
 | DIDWANA-KUCHAMAN (`didwana-kuchaman.json`) | 2,598 | 1,330 (51.2%) |
 | KOTA (`kota.json`) | 2,566 | 302 (11.8%) |

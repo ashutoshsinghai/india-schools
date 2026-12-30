@@ -8,7 +8,7 @@ School-level data for **PUNJAB** — one file per district, inside a zip.
 
 | Districts | Schools | With valid lat/lng |
 |---:|---:|---:|
-| 23 | 32,795 | 24,139 (73.61%) |
+| 23 | 32,801 | 24,140 (73.60%) |
 
 ## Sample
 
@@ -26,26 +26,26 @@ After unzipping, the tree is:
 
 ```
 states/punjab/
-  ludhiana.json   # 3,388 schools
+  ludhiana.json   # 3,390 schools
   amritsar.json   # 2,663 schools
   jalandhar.json   # 2,617 schools
   … (20 more files)
 ```
 
 
-> This state's file also includes **77** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+> This state's file also includes **83** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
 ## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
-| LUDHIANA (`ludhiana.json`) | 3,388 | 2,762 (81.5%) |
+| LUDHIANA (`ludhiana.json`) | 3,390 | 2,762 (81.5%) |
 | AMRITSAR (`amritsar.json`) | 2,663 | 1,914 (71.9%) |
 | JALANDHAR (`jalandhar.json`) | 2,617 | 1,908 (72.9%) |
 | GURDASPUR (`gurdaspur.json`) | 2,420 | 2,024 (83.6%) |
 | HOSHIARPUR (`hoshiarpur.json`) | 2,379 | 2,172 (91.3%) |
 | PATIALA (`patiala.json`) | 2,168 | 1,261 (58.2%) |
 | TARN TARAN (`tarn-taran.json`) | 1,349 | 1,074 (79.6%) |
-| BATHINDA (`bathinda.json`) | 1,291 | 569 (44.1%) |
+| BATHINDA (`bathinda.json`) | 1,295 | 570 (44.0%) |
 | FEROZEPUR (`ferozepur.json`) | 1,287 | 1,029 (80.0%) |
 | SANGRUR (`sangrur.json`) | 1,246 | 1,052 (84.4%) |
 | KAPURTHALA (`kapurthala.json`) | 1,218 | 946 (77.7%) |
