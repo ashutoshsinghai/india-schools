@@ -1,0 +1,28 @@
+# Only README, LICENSE, manifest.csv, and this .gitignore ship to GitHub.
+# The actual data ships via GitHub Releases (zip assets).
+
+# All local data (merged dataset ships via releases, not repo tree)
+data/
+
+# All scripts (contain fetch/method details)
+scripts/
+
+# Pipeline / design notes (describe method)
+PIPELINE.md
+captcha-scrape-playbook.md
+
+# Advisory experiments (keep local — may reveal method heuristics)
+processing/
+
+# Build output for releases
+release/
+
+# Logs, scratch, local env
+logs/
+.env
+.env.*
+.venv/
+venv/
+*.pyc
+__pycache__/
+.DS_Store
