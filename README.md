@@ -67,11 +67,15 @@ After extracting any zip, the tree is the same regardless of tier:
 
 ## States
 
-Every state has its own folder under [`states/`](states/) with a README (download link + district table):
+Every state and union territory has its own folder under [`states/`](states/) with a README (download link + district table). Structurally both are the same — one folder, one zip — but listed separately below for clarity.
 
-[Andaman & Nicobar](states/andaman-nicobar-islands/) *(UT)* · [Andhra Pradesh](states/andhra-pradesh/) · [Arunachal Pradesh](states/arunachal-pradesh/) · [Assam](states/assam/) · [Bihar](states/bihar/) · [Chandigarh](states/chandigarh/) *(UT)* · [Chhattisgarh](states/chhattisgarh/) · [Dadra & Nagar Haveli and Daman & Diu](states/dadra-nagar-haveli-and-daman-diu/) *(UT)* · [Delhi](states/delhi/) *(UT)* · [Goa](states/goa/) · [Gujarat](states/gujarat/) · [Haryana](states/haryana/) · [Himachal Pradesh](states/himachal-pradesh/) · [Jammu & Kashmir](states/jammu-kashmir/) *(UT)* · [Jharkhand](states/jharkhand/) · [Karnataka](states/karnataka/) · [Kerala](states/kerala/) · [Ladakh](states/ladakh/) *(UT)* · [Lakshadweep](states/lakshadweep/) *(UT)* · [Madhya Pradesh](states/madhya-pradesh/) · [Maharashtra](states/maharashtra/) · [Manipur](states/manipur/) · [Meghalaya](states/meghalaya/) · [Mizoram](states/mizoram/) · [Nagaland](states/nagaland/) · [Odisha](states/odisha/) · [Puducherry](states/puducherry/) *(UT)* · [Punjab](states/punjab/) · [Rajasthan](states/rajasthan/) · [Sikkim](states/sikkim/) · [Tamil Nadu](states/tamilnadu/) · [Telangana](states/telangana/) · [Tripura](states/tripura/) · [Uttar Pradesh](states/uttar-pradesh/) · [Uttarakhand](states/uttarakhand/) · [West Bengal](states/west-bengal/)
+### 28 States
 
-*8 of the 36 entries above are Union Territories (marked UT); the rest are states. From a schools-data perspective both are treated the same way — one folder, one zip.*
+[Andhra Pradesh](states/andhra-pradesh/) · [Arunachal Pradesh](states/arunachal-pradesh/) · [Assam](states/assam/) · [Bihar](states/bihar/) · [Chhattisgarh](states/chhattisgarh/) · [Goa](states/goa/) · [Gujarat](states/gujarat/) · [Haryana](states/haryana/) · [Himachal Pradesh](states/himachal-pradesh/) · [Jharkhand](states/jharkhand/) · [Karnataka](states/karnataka/) · [Kerala](states/kerala/) · [Madhya Pradesh](states/madhya-pradesh/) · [Maharashtra](states/maharashtra/) · [Manipur](states/manipur/) · [Meghalaya](states/meghalaya/) · [Mizoram](states/mizoram/) · [Nagaland](states/nagaland/) · [Odisha](states/odisha/) · [Punjab](states/punjab/) · [Rajasthan](states/rajasthan/) · [Sikkim](states/sikkim/) · [Tamil Nadu](states/tamilnadu/) · [Telangana](states/telangana/) · [Tripura](states/tripura/) · [Uttar Pradesh](states/uttar-pradesh/) · [Uttarakhand](states/uttarakhand/) · [West Bengal](states/west-bengal/)
+
+### 8 Union Territories
+
+[Andaman & Nicobar Islands](states/andaman-nicobar-islands/) · [Chandigarh](states/chandigarh/) · [Dadra & Nagar Haveli and Daman & Diu](states/dadra-nagar-haveli-and-daman-diu/) · [Delhi](states/delhi/) · [Jammu & Kashmir](states/jammu-kashmir/) · [Ladakh](states/ladakh/) · [Lakshadweep](states/lakshadweep/) · [Puducherry](states/puducherry/)
 
 ### Central education networks
 
