@@ -6,11 +6,15 @@ School-level data for **JAMMU & KASHMIR** — one file per district, inside a zi
 
 ## At a glance
 
-| Districts | Schools | With valid lat/lng | Zip size |
-|---:|---:|---:|---:|
-| 20 | 29,902 | 23,334 (78.03%) | 3.4 MB |
+| Districts | Schools | With valid lat/lng |
+|---:|---:|---:|
+| 20 | 29,970 | 23,376 (78.00%) |
 
-## Download
+## Sample
+
+[`sample.json`](sample.json) — 9 real records from this state (3 schools × 3 districts). Browse it in the repo without downloading the full zip.
+
+## Full download
 
 ```bash
 curl -L -o jammu-kashmir.zip \
@@ -18,46 +22,46 @@ curl -L -o jammu-kashmir.zip \
 unzip jammu-kashmir.zip
 ```
 
-After unzipping:
+After unzipping, the tree is:
 
 ```
-jammu-kashmir/
-  anantnag.json   # 2,042 schools
-  bandipora.json   # 949 schools
-  baramulla.json   # 2,441 schools
-  … (17 more district files)
+states/jammu-kashmir/
+  jammu.json   # 2,586 schools
+  baramulla.json   # 2,444 schools
+  kupwara.json   # 2,228 schools
+  … (17 more files)
 ```
 
-**SHA-256:** `62157e9a371ae272a5110769b9338eda07cbc9bc1281571fd7e74704691255e4`
 
-## Districts in this file
+> This state's file also includes **68** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
-| JAMMU (`jammu.json`) | 2,571 | 1,942 (75.5%) |
-| BARAMULLA (`baramulla.json`) | 2,441 | 1,727 (70.7%) |
-| KUPWARA (`kupwara.json`) | 2,227 | 1,653 (74.2%) |
-| RAJOURI (`rajouri.json`) | 2,145 | 1,811 (84.4%) |
-| ANANTNAG (`anantnag.json`) | 2,042 | 1,535 (75.2%) |
-| KATHUA (`kathua.json`) | 1,864 | 1,391 (74.6%) |
-| POONCH (`poonch.json`) | 1,864 | 1,652 (88.6%) |
-| UDHAMPUR (`udhampur.json`) | 1,851 | 1,686 (91.1%) |
-| BUDGAM (`budgam.json`) | 1,620 | 1,172 (72.3%) |
-| DODA (`doda.json`) | 1,576 | 1,268 (80.5%) |
-| REASI (`reasi.json`) | 1,284 | 1,181 (92.0%) |
-| PULWAMA (`pulwama.json`) | 1,137 | 889 (78.2%) |
-| SRINAGAR (`srinagar.json`) | 1,064 | 700 (65.8%) |
-| KULGAM (`kulgam.json`) | 1,063 | 680 (64.0%) |
-| RAMBAN (`ramban.json`) | 1,063 | 1,031 (97.0%) |
-| KISHTWAR (`kishtwar.json`) | 963 | 815 (84.6%) |
-| BANDIPORA (`bandipora.json`) | 949 | 612 (64.5%) |
-| SAMBA (`samba.json`) | 742 | 558 (75.2%) |
-| GANDERBAL (`ganderbal.json`) | 734 | 517 (70.4%) |
+| JAMMU (`jammu.json`) | 2,586 | 1,955 (75.6%) |
+| BARAMULLA (`baramulla.json`) | 2,444 | 1,729 (70.7%) |
+| KUPWARA (`kupwara.json`) | 2,228 | 1,653 (74.2%) |
+| RAJOURI (`rajouri.json`) | 2,147 | 1,813 (84.4%) |
+| ANANTNAG (`anantnag.json`) | 2,046 | 1,535 (75.0%) |
+| KATHUA (`kathua.json`) | 1,869 | 1,395 (74.6%) |
+| POONCH (`poonch.json`) | 1,865 | 1,652 (88.6%) |
+| UDHAMPUR (`udhampur.json`) | 1,857 | 1,690 (91.0%) |
+| BUDGAM (`budgam.json`) | 1,621 | 1,172 (72.3%) |
+| DODA (`doda.json`) | 1,580 | 1,270 (80.4%) |
+| REASI (`reasi.json`) | 1,288 | 1,183 (91.8%) |
+| PULWAMA (`pulwama.json`) | 1,142 | 892 (78.1%) |
+| SRINAGAR (`srinagar.json`) | 1,066 | 702 (65.9%) |
+| KULGAM (`kulgam.json`) | 1,065 | 681 (63.9%) |
+| RAMBAN (`ramban.json`) | 1,065 | 1,032 (96.9%) |
+| KISHTWAR (`kishtwar.json`) | 967 | 817 (84.5%) |
+| BANDIPORA (`bandipora.json`) | 951 | 613 (64.5%) |
+| SAMBA (`samba.json`) | 746 | 561 (75.2%) |
+| GANDERBAL (`ganderbal.json`) | 735 | 517 (70.3%) |
 | SHOPIAN (`shopian.json`) | 702 | 514 (73.2%) |
 
 ## Schema
 
-Every record follows the same schema as the rest of the dataset — see the [main README](../README.md#school-record-schema) for the full field list.
+Every record follows the same schema as the rest of the dataset — see the [main README](../../README.md#school-record-schema) for the full field list.
 
 ## Licence & citation
 

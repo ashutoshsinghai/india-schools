@@ -6,11 +6,15 @@ School-level data for **LAKSHADWEEP** — one file per district, inside a zip.
 
 ## At a glance
 
-| Districts | Schools | With valid lat/lng | Zip size |
-|---:|---:|---:|---:|
-| 1 | 43 | 31 (72.09%) | 0.0 MB |
+| Districts | Schools | With valid lat/lng |
+|---:|---:|---:|
+| 1 | 45 | 33 (73.33%) |
 
-## Download
+## Sample
+
+[`sample.json`](sample.json) — 3 real records from this state (3 schools × 3 districts). Browse it in the repo without downloading the full zip.
+
+## Full download
 
 ```bash
 curl -L -o lakshadweep.zip \
@@ -18,24 +22,24 @@ curl -L -o lakshadweep.zip \
 unzip lakshadweep.zip
 ```
 
-After unzipping:
+After unzipping, the tree is:
 
 ```
-lakshadweep/
-  lakshadweep-district.json   # 43 schools
+states/lakshadweep/
+  lakshadweep-district.json   # 45 schools
 ```
 
-**SHA-256:** `4194b5bb28c46e38a26115378b7bdb06bdf15aa9f9734b5fdea3ac3a4ba49c6a`
 
-## Districts in this file
+> This state's file also includes **2** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
-| LAKSHADWEEP DISTRICT (`lakshadweep-district.json`) | 43 | 31 (72.1%) |
+| LAKSHADWEEP DISTRICT (`lakshadweep-district.json`) | 45 | 33 (73.3%) |
 
 ## Schema
 
-Every record follows the same schema as the rest of the dataset — see the [main README](../README.md#school-record-schema) for the full field list.
+Every record follows the same schema as the rest of the dataset — see the [main README](../../README.md#school-record-schema) for the full field list.
 
 ## Licence & citation
 

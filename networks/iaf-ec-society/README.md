@@ -1,16 +1,20 @@
 # IAF EC SOCIETY
 
-School-level data for **IAF EC SOCIETY** — one file per district, inside a zip.
+School-level data for **IAF EC SOCIETY** — one file per region, inside a zip.
 
 **[&larr; Back to india-schools](../../README.md)**
 
 ## At a glance
 
-| Districts | Schools | With valid lat/lng | Zip size |
-|---:|---:|---:|---:|
-| 8 | 120 | 87 (72.50%) | 0.0 MB |
+| Regions | Schools | With valid lat/lng |
+|---:|---:|---:|
+| 8 | 120 | 87 (72.50%) |
 
-## Download
+## Sample
+
+[`sample.json`](sample.json) — 9 real records from this network (3 schools × 3 regions). Browse it in the repo without downloading the full zip.
+
+## Full download
 
 ```bash
 curl -L -o iaf-ec-society.zip \
@@ -18,21 +22,19 @@ curl -L -o iaf-ec-society.zip \
 unzip iaf-ec-society.zip
 ```
 
-After unzipping:
+After unzipping, the tree is:
 
 ```
-iaf-ec-society/
-  air-headquarters.json   # 9 schools
-  central-air-command.json   # 10 schools
+networks/iaf-ec-society/
+  western-air-command.json   # 31 schools
+  south-western-air-command.json   # 22 schools
   eastern-air-command.json   # 19 schools
-  … (5 more district files)
+  … (5 more files)
 ```
 
-**SHA-256:** `0e7a64d31b8dc2ecccd34f0582bb28477b195608ca6eb650b11bbf7dc760eebc`
+## Regions in this network
 
-## Districts in this file
-
-| District | Schools | With valid lat/lng |
+| Region | Schools | With valid lat/lng |
 |---|---:|---:|
 | WESTERN AIR COMMAND (`western-air-command.json`) | 31 | 24 (77.4%) |
 | SOUTH WESTERN AIR COMMAND (`south-western-air-command.json`) | 22 | 22 (100.0%) |
@@ -45,7 +47,7 @@ iaf-ec-society/
 
 ## Schema
 
-Every record follows the same schema as the rest of the dataset — see the [main README](../README.md#school-record-schema) for the full field list.
+Every record follows the same schema as the rest of the dataset — see the [main README](../../README.md#school-record-schema) for the full field list.
 
 ## Licence & citation
 

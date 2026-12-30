@@ -6,11 +6,15 @@ School-level data for **ANDAMAN & NICOBAR ISLANDS** — one file per district, i
 
 ## At a glance
 
-| Districts | Schools | With valid lat/lng | Zip size |
-|---:|---:|---:|---:|
-| 3 | 427 | 359 (84.07%) | 0.0 MB |
+| Districts | Schools | With valid lat/lng |
+|---:|---:|---:|
+| 3 | 435 | 367 (84.37%) |
 
-## Download
+## Sample
+
+[`sample.json`](sample.json) — 9 real records from this state (3 schools × 3 districts). Browse it in the repo without downloading the full zip.
+
+## Full download
 
 ```bash
 curl -L -o andaman-nicobar-islands.zip \
@@ -18,28 +22,28 @@ curl -L -o andaman-nicobar-islands.zip \
 unzip andaman-nicobar-islands.zip
 ```
 
-After unzipping:
+After unzipping, the tree is:
 
 ```
-andaman-nicobar-islands/
-  andamans.json   # 182 schools
-  middle-and-north-andamans.json   # 188 schools
-  nicobars.json   # 57 schools
+states/andaman-nicobar-islands/
+  middle-and-north-andamans.json   # 189 schools
+  andamans.json   # 188 schools
+  nicobars.json   # 58 schools
 ```
 
-**SHA-256:** `422e52e34737f0df936bdda667ec93034afd6b6ed91baa8b7fc42e5bd50b74f9`
 
-## Districts in this file
+> This state's file also includes **8** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
-| MIDDLE AND NORTH ANDAMANS (`middle-and-north-andamans.json`) | 188 | 149 (79.3%) |
-| ANDAMANS (`andamans.json`) | 182 | 166 (91.2%) |
-| NICOBARS (`nicobars.json`) | 57 | 44 (77.2%) |
+| MIDDLE AND NORTH ANDAMANS (`middle-and-north-andamans.json`) | 189 | 150 (79.4%) |
+| ANDAMANS (`andamans.json`) | 188 | 172 (91.5%) |
+| NICOBARS (`nicobars.json`) | 58 | 45 (77.6%) |
 
 ## Schema
 
-Every record follows the same schema as the rest of the dataset — see the [main README](../README.md#school-record-schema) for the full field list.
+Every record follows the same schema as the rest of the dataset — see the [main README](../../README.md#school-record-schema) for the full field list.
 
 ## Licence & citation
 

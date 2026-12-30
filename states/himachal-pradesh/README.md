@@ -6,11 +6,15 @@ School-level data for **HIMACHAL PRADESH** — one file per district, inside a z
 
 ## At a glance
 
-| Districts | Schools | With valid lat/lng | Zip size |
-|---:|---:|---:|---:|
-| 12 | 18,988 | 11,777 (62.02%) | 2.3 MB |
+| Districts | Schools | With valid lat/lng |
+|---:|---:|---:|
+| 12 | 19,028 | 11,777 (61.89%) |
 
-## Download
+## Sample
+
+[`sample.json`](sample.json) — 9 real records from this state (3 schools × 3 districts). Browse it in the repo without downloading the full zip.
+
+## Full download
 
 ```bash
 curl -L -o himachal-pradesh.zip \
@@ -18,38 +22,38 @@ curl -L -o himachal-pradesh.zip \
 unzip himachal-pradesh.zip
 ```
 
-After unzipping:
+After unzipping, the tree is:
 
 ```
-himachal-pradesh/
-  bilaspur-h-p.json   # 1,066 schools
-  chamba.json   # 1,918 schools
-  hamirpur-h-p.json   # 1,001 schools
-  … (9 more district files)
+states/himachal-pradesh/
+  kangra.json   # 3,261 schools
+  mandi.json   # 3,032 schools
+  shimla.json   # 2,709 schools
+  … (9 more files)
 ```
 
-**SHA-256:** `e1e473f3a008bf9abf786b8684f17ba2c0f8ad1af04ae0d26c0bc0c0e4080ef6`
 
-## Districts in this file
+> This state's file also includes **40** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
-| KANGRA (`kangra.json`) | 3,254 | 2,823 (86.8%) |
-| MANDI (`mandi.json`) | 3,028 | 1,645 (54.3%) |
-| SHIMLA (`shimla.json`) | 2,704 | 2,136 (79.0%) |
-| CHAMBA (`chamba.json`) | 1,918 | 691 (36.0%) |
-| SIRMAUR (`sirmaur.json`) | 1,704 | 469 (27.5%) |
-| SOLAN (`solan.json`) | 1,478 | 1,357 (91.8%) |
-| KULLU (`kullu.json`) | 1,297 | 687 (53.0%) |
-| BILASPUR (H.P.) (`bilaspur-h-p.json`) | 1,066 | 545 (51.1%) |
-| HAMIRPUR (H.P.) (`hamirpur-h-p.json`) | 1,001 | 802 (80.1%) |
-| UNA (`una.json`) | 950 | 225 (23.7%) |
-| KINNAUR (`kinnaur.json`) | 316 | 205 (64.9%) |
-| LAHUL & SPITI (`lahul-spiti.json`) | 272 | 192 (70.6%) |
+| KANGRA (`kangra.json`) | 3,261 | 2,823 (86.6%) |
+| MANDI (`mandi.json`) | 3,032 | 1,645 (54.3%) |
+| SHIMLA (`shimla.json`) | 2,709 | 2,136 (78.8%) |
+| CHAMBA (`chamba.json`) | 1,923 | 691 (35.9%) |
+| SIRMAUR (`sirmaur.json`) | 1,705 | 469 (27.5%) |
+| SOLAN (`solan.json`) | 1,482 | 1,357 (91.6%) |
+| KULLU (`kullu.json`) | 1,299 | 687 (52.9%) |
+| BILASPUR (H.P.) (`bilaspur-h-p.json`) | 1,068 | 545 (51.0%) |
+| HAMIRPUR (H.P.) (`hamirpur-h-p.json`) | 1,004 | 802 (79.9%) |
+| UNA (`una.json`) | 953 | 225 (23.6%) |
+| KINNAUR (`kinnaur.json`) | 318 | 205 (64.5%) |
+| LAHUL & SPITI (`lahul-spiti.json`) | 274 | 192 (70.1%) |
 
 ## Schema
 
-Every record follows the same schema as the rest of the dataset — see the [main README](../README.md#school-record-schema) for the full field list.
+Every record follows the same schema as the rest of the dataset — see the [main README](../../README.md#school-record-schema) for the full field list.
 
 ## Licence & citation
 

@@ -6,11 +6,15 @@ School-level data for **MANIPUR** — one file per district, inside a zip.
 
 ## At a glance
 
-| Districts | Schools | With valid lat/lng | Zip size |
-|---:|---:|---:|---:|
-| 16 | 5,445 | 2,222 (40.81%) | 0.5 MB |
+| Districts | Schools | With valid lat/lng |
+|---:|---:|---:|
+| 16 | 5,468 | 2,243 (41.02%) |
 
-## Download
+## Sample
+
+[`sample.json`](sample.json) — 9 real records from this state (3 schools × 3 districts). Browse it in the repo without downloading the full zip.
+
+## Full download
 
 ```bash
 curl -L -o manipur.zip \
@@ -18,42 +22,42 @@ curl -L -o manipur.zip \
 unzip manipur.zip
 ```
 
-After unzipping:
+After unzipping, the tree is:
 
 ```
-manipur/
-  bishnupur.json   # 397 schools
-  chandel.json   # 242 schools
-  churachandpur.json   # 511 schools
-  … (13 more district files)
+states/manipur/
+  imphal-west.json   # 700 schools
+  imphal-east.json   # 639 schools
+  kangpokpi.json   # 550 schools
+  … (13 more files)
 ```
 
-**SHA-256:** `3e6177e9043128897b264a67b49fd45188a0815062e7ca5bbc3ee5f85ba47811`
 
-## Districts in this file
+> This state's file also includes **23** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
-| IMPHAL WEST (`imphal-west.json`) | 697 | 233 (33.4%) |
-| IMPHAL EAST (`imphal-east.json`) | 636 | 94 (14.8%) |
-| KANGPOKPI (`kangpokpi.json`) | 548 | 301 (54.9%) |
-| CHURACHANDPUR (`churachandpur.json`) | 511 | 318 (62.2%) |
-| THOUBAL (`thoubal.json`) | 480 | 176 (36.7%) |
-| BISHNUPUR (`bishnupur.json`) | 397 | 214 (53.9%) |
-| SENAPATI (`senapati.json`) | 384 | 91 (23.7%) |
-| TAMENGLONG (`tamenglong.json`) | 291 | 68 (23.4%) |
-| UKHRUL (`ukhrul.json`) | 274 | 159 (58.0%) |
-| CHANDEL (`chandel.json`) | 242 | 140 (57.9%) |
-| KAKCHING (`kakching.json`) | 214 | 79 (36.9%) |
+| IMPHAL WEST (`imphal-west.json`) | 700 | 236 (33.7%) |
+| IMPHAL EAST (`imphal-east.json`) | 639 | 97 (15.2%) |
+| KANGPOKPI (`kangpokpi.json`) | 550 | 301 (54.7%) |
+| CHURACHANDPUR (`churachandpur.json`) | 514 | 321 (62.5%) |
+| THOUBAL (`thoubal.json`) | 481 | 177 (36.8%) |
+| BISHNUPUR (`bishnupur.json`) | 398 | 215 (54.0%) |
+| SENAPATI (`senapati.json`) | 385 | 92 (23.9%) |
+| TAMENGLONG (`tamenglong.json`) | 293 | 70 (23.9%) |
+| UKHRUL (`ukhrul.json`) | 277 | 162 (58.5%) |
+| CHANDEL (`chandel.json`) | 244 | 142 (58.2%) |
+| KAKCHING (`kakching.json`) | 215 | 80 (37.2%) |
 | KAMJONG (`kamjong.json`) | 172 | 62 (36.0%) |
 | TENGNOUPAL (`tengnoupal.json`) | 167 | 107 (64.1%) |
-| NONEY (`noney.json`) | 165 | 46 (27.9%) |
+| NONEY (`noney.json`) | 166 | 47 (28.3%) |
 | PHERZAWL (`pherzawl.json`) | 141 | 52 (36.9%) |
 | JIRIBAM (`jiribam.json`) | 126 | 82 (65.1%) |
 
 ## Schema
 
-Every record follows the same schema as the rest of the dataset — see the [main README](../README.md#school-record-schema) for the full field list.
+Every record follows the same schema as the rest of the dataset — see the [main README](../../README.md#school-record-schema) for the full field list.
 
 ## Licence & citation
 

@@ -1,16 +1,20 @@
 # NAVODAYA VIDYALAYA SAMITI
 
-School-level data for **NAVODAYA VIDYALAYA SAMITI** — one file per district, inside a zip.
+School-level data for **NAVODAYA VIDYALAYA SAMITI** — one file per region, inside a zip.
 
 **[&larr; Back to india-schools](../../README.md)**
 
 ## At a glance
 
-| Districts | Schools | With valid lat/lng | Zip size |
-|---:|---:|---:|---:|
-| 8 | 570 | 380 (66.67%) | 0.1 MB |
+| Regions | Schools | With valid lat/lng |
+|---:|---:|---:|
+| 8 | 570 | 380 (66.67%) |
 
-## Download
+## Sample
+
+[`sample.json`](sample.json) — 9 real records from this network (3 schools × 3 regions). Browse it in the repo without downloading the full zip.
+
+## Full download
 
 ```bash
 curl -L -o navodaya-vidyalaya-samiti.zip \
@@ -18,21 +22,19 @@ curl -L -o navodaya-vidyalaya-samiti.zip \
 unzip navodaya-vidyalaya-samiti.zip
 ```
 
-After unzipping:
+After unzipping, the tree is:
 
 ```
-navodaya-vidyalaya-samiti/
-  bhopal-region.json   # 54 schools
-  chandigarh-region.json   # 58 schools
+networks/navodaya-vidyalaya-samiti/
+  shillong-region.json   # 106 schools
+  lucknow-region.json   # 89 schools
   hyderabad-region.json   # 83 schools
-  … (5 more district files)
+  … (5 more files)
 ```
 
-**SHA-256:** `c624f25995e1bd321b651345d451a19ce507c2bd63874901a18e0b778069aaee`
+## Regions in this network
 
-## Districts in this file
-
-| District | Schools | With valid lat/lng |
+| Region | Schools | With valid lat/lng |
 |---|---:|---:|
 | SHILLONG REGION (`shillong-region.json`) | 106 | 102 (96.2%) |
 | LUCKNOW REGION (`lucknow-region.json`) | 89 | 52 (58.4%) |
@@ -45,7 +47,7 @@ navodaya-vidyalaya-samiti/
 
 ## Schema
 
-Every record follows the same schema as the rest of the dataset — see the [main README](../README.md#school-record-schema) for the full field list.
+Every record follows the same schema as the rest of the dataset — see the [main README](../../README.md#school-record-schema) for the full field list.
 
 ## Licence & citation
 

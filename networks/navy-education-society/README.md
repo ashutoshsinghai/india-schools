@@ -1,16 +1,20 @@
 # NAVY EDUCATION SOCIETY
 
-School-level data for **NAVY EDUCATION SOCIETY** — one file per district, inside a zip.
+School-level data for **NAVY EDUCATION SOCIETY** — one file per region, inside a zip.
 
 **[&larr; Back to india-schools](../../README.md)**
 
 ## At a glance
 
-| Districts | Schools | With valid lat/lng | Zip size |
-|---:|---:|---:|---:|
-| 5 | 36 | 36 (100.00%) | 0.0 MB |
+| Regions | Schools | With valid lat/lng |
+|---:|---:|---:|
+| 5 | 36 | 36 (100.00%) |
 
-## Download
+## Sample
+
+[`sample.json`](sample.json) — 9 real records from this network (3 schools × 3 regions). Browse it in the repo without downloading the full zip.
+
+## Full download
 
 ```bash
 curl -L -o navy-education-society.zip \
@@ -18,31 +22,29 @@ curl -L -o navy-education-society.zip \
 unzip navy-education-society.zip
 ```
 
-After unzipping:
+After unzipping, the tree is:
 
 ```
-navy-education-society/
-  andaman-and-nicobar-command.json   # 3 schools
+networks/navy-education-society/
+  western-naval-command.json   # 11 schools
   eastern-naval-command.json   # 11 schools
-  navy-education-society-hq.json   # 1 schools
-  … (2 more district files)
+  southern-naval-command.json   # 10 schools
+  … (2 more files)
 ```
 
-**SHA-256:** `799f695699951c3ee0625becfa23f27ceb09a9075cfc4f11479075e55f2a1c0b`
+## Regions in this network
 
-## Districts in this file
-
-| District | Schools | With valid lat/lng |
+| Region | Schools | With valid lat/lng |
 |---|---:|---:|
-| EASTERN NAVAL COMMAND (`eastern-naval-command.json`) | 11 | 11 (100.0%) |
 | WESTERN NAVAL COMMAND (`western-naval-command.json`) | 11 | 11 (100.0%) |
+| EASTERN NAVAL COMMAND (`eastern-naval-command.json`) | 11 | 11 (100.0%) |
 | SOUTHERN NAVAL COMMAND (`southern-naval-command.json`) | 10 | 10 (100.0%) |
 | ANDAMAN AND NICOBAR COMMAND (`andaman-and-nicobar-command.json`) | 3 | 3 (100.0%) |
 | NAVY EDUCATION SOCIETY HQ (`navy-education-society-hq.json`) | 1 | 1 (100.0%) |
 
 ## Schema
 
-Every record follows the same schema as the rest of the dataset — see the [main README](../README.md#school-record-schema) for the full field list.
+Every record follows the same schema as the rest of the dataset — see the [main README](../../README.md#school-record-schema) for the full field list.
 
 ## Licence & citation
 

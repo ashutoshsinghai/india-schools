@@ -6,11 +6,15 @@ School-level data for **PUNJAB** — one file per district, inside a zip.
 
 ## At a glance
 
-| Districts | Schools | With valid lat/lng | Zip size |
-|---:|---:|---:|---:|
-| 23 | 32,718 | 24,131 (73.75%) | 4.3 MB |
+| Districts | Schools | With valid lat/lng |
+|---:|---:|---:|
+| 23 | 32,795 | 24,139 (73.61%) |
 
-## Download
+## Sample
+
+[`sample.json`](sample.json) — 9 real records from this state (3 schools × 3 districts). Browse it in the repo without downloading the full zip.
+
+## Full download
 
 ```bash
 curl -L -o punjab.zip \
@@ -18,49 +22,49 @@ curl -L -o punjab.zip \
 unzip punjab.zip
 ```
 
-After unzipping:
+After unzipping, the tree is:
 
 ```
-punjab/
-  amritsar.json   # 2,657 schools
-  barnala.json   # 549 schools
-  bathinda.json   # 1,288 schools
-  … (20 more district files)
+states/punjab/
+  ludhiana.json   # 3,388 schools
+  amritsar.json   # 2,663 schools
+  jalandhar.json   # 2,617 schools
+  … (20 more files)
 ```
 
-**SHA-256:** `50fc506c855afe02500cb5b342361eca739775fd33f36694186e8063311aa1a2`
 
-## Districts in this file
+> This state's file also includes **77** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
-| LUDHIANA (`ludhiana.json`) | 3,385 | 2,761 (81.6%) |
-| AMRITSAR (`amritsar.json`) | 2,657 | 1,913 (72.0%) |
-| JALANDHAR (`jalandhar.json`) | 2,608 | 1,906 (73.1%) |
-| GURDASPUR (`gurdaspur.json`) | 2,417 | 2,023 (83.7%) |
-| HOSHIARPUR (`hoshiarpur.json`) | 2,377 | 2,172 (91.4%) |
-| PATIALA (`patiala.json`) | 2,163 | 1,261 (58.3%) |
-| TARN TARAN (`tarn-taran.json`) | 1,346 | 1,074 (79.8%) |
-| BATHINDA (`bathinda.json`) | 1,288 | 568 (44.1%) |
-| FEROZEPUR (`ferozepur.json`) | 1,283 | 1,029 (80.2%) |
-| SANGRUR (`sangrur.json`) | 1,243 | 1,052 (84.6%) |
-| KAPURTHALA (`kapurthala.json`) | 1,213 | 946 (78.0%) |
-| FAZILKA (`fazilka.json`) | 1,190 | 951 (79.9%) |
-| RUPNAGAR (`rupnagar.json`) | 1,178 | 742 (63.0%) |
-| S.A.S NAGAR (`s-a-s-nagar.json`) | 1,171 | 1,056 (90.2%) |
-| MOGA (`moga.json`) | 985 | 715 (72.6%) |
-| MANSA (`mansa.json`) | 977 | 602 (61.6%) |
-| PATHANKOT (`pathankot.json`) | 935 | 558 (59.7%) |
-| SRI MUKTSAR SAHIB (`sri-muktsar-sahib.json`) | 917 | 737 (80.4%) |
-| FATEHGARH SAHIB (`fatehgarh-sahib.json`) | 891 | 83 (9.3%) |
-| SHAHID BHAGAT SINGH NAGAR (`shahid-bhagat-singh-nagar.json`) | 866 | 773 (89.3%) |
-| FARIDKOT (`faridkot.json`) | 635 | 426 (67.1%) |
-| BARNALA (`barnala.json`) | 549 | 428 (78.0%) |
+| LUDHIANA (`ludhiana.json`) | 3,388 | 2,762 (81.5%) |
+| AMRITSAR (`amritsar.json`) | 2,663 | 1,914 (71.9%) |
+| JALANDHAR (`jalandhar.json`) | 2,617 | 1,908 (72.9%) |
+| GURDASPUR (`gurdaspur.json`) | 2,420 | 2,024 (83.6%) |
+| HOSHIARPUR (`hoshiarpur.json`) | 2,379 | 2,172 (91.3%) |
+| PATIALA (`patiala.json`) | 2,168 | 1,261 (58.2%) |
+| TARN TARAN (`tarn-taran.json`) | 1,349 | 1,074 (79.6%) |
+| BATHINDA (`bathinda.json`) | 1,291 | 569 (44.1%) |
+| FEROZEPUR (`ferozepur.json`) | 1,287 | 1,029 (80.0%) |
+| SANGRUR (`sangrur.json`) | 1,246 | 1,052 (84.4%) |
+| KAPURTHALA (`kapurthala.json`) | 1,218 | 946 (77.7%) |
+| FAZILKA (`fazilka.json`) | 1,194 | 951 (79.6%) |
+| RUPNAGAR (`rupnagar.json`) | 1,181 | 742 (62.8%) |
+| S.A.S NAGAR (`s-a-s-nagar.json`) | 1,177 | 1,057 (89.8%) |
+| MOGA (`moga.json`) | 986 | 715 (72.5%) |
+| MANSA (`mansa.json`) | 978 | 602 (61.6%) |
+| PATHANKOT (`pathankot.json`) | 942 | 559 (59.3%) |
+| SRI MUKTSAR SAHIB (`sri-muktsar-sahib.json`) | 918 | 737 (80.3%) |
+| FATEHGARH SAHIB (`fatehgarh-sahib.json`) | 893 | 83 (9.3%) |
+| SHAHID BHAGAT SINGH NAGAR (`shahid-bhagat-singh-nagar.json`) | 867 | 773 (89.2%) |
+| FARIDKOT (`faridkot.json`) | 637 | 426 (66.9%) |
+| BARNALA (`barnala.json`) | 552 | 428 (77.5%) |
 | MALERKOTLA (`malerkotla.json`) | 444 | 355 (80.0%) |
 
 ## Schema
 
-Every record follows the same schema as the rest of the dataset — see the [main README](../README.md#school-record-schema) for the full field list.
+Every record follows the same schema as the rest of the dataset — see the [main README](../../README.md#school-record-schema) for the full field list.
 
 ## Licence & citation
 

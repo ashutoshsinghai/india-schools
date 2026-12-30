@@ -71,7 +71,11 @@ Every state has its own folder under [`states/`](states/) with a README (downloa
 
 [Andaman & Nicobar](states/andaman-nicobar-islands/) · [Andhra Pradesh](states/andhra-pradesh/) · [Arunachal Pradesh](states/arunachal-pradesh/) · [Assam](states/assam/) · [Bihar](states/bihar/) · [Chandigarh](states/chandigarh/) · [Chhattisgarh](states/chhattisgarh/) · [Dadra & Nagar Haveli and Daman & Diu](states/dadra-nagar-haveli-and-daman-diu/) · [Delhi](states/delhi/) · [Goa](states/goa/) · [Gujarat](states/gujarat/) · [Haryana](states/haryana/) · [Himachal Pradesh](states/himachal-pradesh/) · [Jammu & Kashmir](states/jammu-kashmir/) · [Jharkhand](states/jharkhand/) · [Karnataka](states/karnataka/) · [Kerala](states/kerala/) · [Ladakh](states/ladakh/) · [Lakshadweep](states/lakshadweep/) · [Madhya Pradesh](states/madhya-pradesh/) · [Maharashtra](states/maharashtra/) · [Manipur](states/manipur/) · [Meghalaya](states/meghalaya/) · [Mizoram](states/mizoram/) · [Nagaland](states/nagaland/) · [Odisha](states/odisha/) · [Puducherry](states/puducherry/) · [Punjab](states/punjab/) · [Rajasthan](states/rajasthan/) · [Sikkim](states/sikkim/) · [Tamil Nadu](states/tamilnadu/) · [Telangana](states/telangana/) · [Tripura](states/tripura/) · [Uttar Pradesh](states/uttar-pradesh/) · [Uttarakhand](states/uttarakhand/) · [West Bengal](states/west-bengal/)
 
-**Central education societies:** [IAF EC Society](states/iaf-ec-society/) · [Kendriya Vidyalaya Sanghathan](states/kendriya-vidyalaya-sanghathan/) · [Navodaya Vidyalaya Samiti](states/navodaya-vidyalaya-samiti/) · [Navy Education Society](states/navy-education-society/)
+### Central education networks
+
+These bodies run schools across the country. Each network has its own folder under [`networks/`](networks/) with a README and sample file. **Schools in a network are also included in the geographic state where they sit** (so a KV in Delhi shows up in both `delhi.zip` and `kendriya-vidyalaya-sanghathan.zip`).
+
+[IAF EC Society](networks/iaf-ec-society/) · [Kendriya Vidyalaya Sanghathan](networks/kendriya-vidyalaya-sanghathan/) · [Navodaya Vidyalaya Samiti](networks/navodaya-vidyalaya-samiti/) · [Navy Education Society](networks/navy-education-society/)
 
 ## File shape
 

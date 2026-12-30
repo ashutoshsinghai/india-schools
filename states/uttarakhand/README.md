@@ -6,11 +6,15 @@ School-level data for **UTTARAKHAND** — one file per district, inside a zip.
 
 ## At a glance
 
-| Districts | Schools | With valid lat/lng | Zip size |
-|---:|---:|---:|---:|
-| 13 | 26,539 | 4,573 (17.23%) | 2.7 MB |
+| Districts | Schools | With valid lat/lng |
+|---:|---:|---:|
+| 13 | 26,600 | 4,602 (17.30%) |
 
-## Download
+## Sample
+
+[`sample.json`](sample.json) — 9 real records from this state (3 schools × 3 districts). Browse it in the repo without downloading the full zip.
+
+## Full download
 
 ```bash
 curl -L -o uttarakhand.zip \
@@ -18,39 +22,39 @@ curl -L -o uttarakhand.zip \
 unzip uttarakhand.zip
 ```
 
-After unzipping:
+After unzipping, the tree is:
 
 ```
-uttarakhand/
-  almora.json   # 2,290 schools
-  bageshwar.json   # 997 schools
-  chamoli.json   # 1,796 schools
-  … (10 more district files)
+states/uttarakhand/
+  dehradun.json   # 3,024 schools
+  haridwar.json   # 2,926 schools
+  pauri-garhwal.json   # 2,742 schools
+  … (10 more files)
 ```
 
-**SHA-256:** `b9c052f0257eac3f15d81bd39ed2108ea4250bd15f1af07d5b1465302d7a658b`
 
-## Districts in this file
+> This state's file also includes **61** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
-| DEHRADUN (`dehradun.json`) | 3,009 | 669 (22.2%) |
-| HARIDWAR (`haridwar.json`) | 2,922 | 807 (27.6%) |
-| PAURI GARHWAL (`pauri-garhwal.json`) | 2,737 | 503 (18.4%) |
-| UDHAM SINGH NAGAR (`udham-singh-nagar.json`) | 2,638 | 33 (1.3%) |
-| TEHRI GARHWAL (`tehri-garhwal.json`) | 2,598 | 15 (0.6%) |
-| ALMORA (`almora.json`) | 2,290 | 137 (6.0%) |
-| NAINITAL (`nainital.json`) | 2,182 | 84 (3.8%) |
-| PITHORAGARH (`pithoragarh.json`) | 2,012 | 249 (12.4%) |
-| CHAMOLI (`chamoli.json`) | 1,796 | 435 (24.2%) |
-| UTTARKASHI (`uttarkashi.json`) | 1,446 | 501 (34.6%) |
-| RUDRAPRAYAG (`rudraprayag.json`) | 1,040 | 292 (28.1%) |
-| BAGESHWAR (`bageshwar.json`) | 997 | 604 (60.6%) |
-| CHAMPAWAT (`champawat.json`) | 872 | 244 (28.0%) |
+| DEHRADUN (`dehradun.json`) | 3,024 | 676 (22.4%) |
+| HARIDWAR (`haridwar.json`) | 2,926 | 808 (27.6%) |
+| PAURI GARHWAL (`pauri-garhwal.json`) | 2,742 | 506 (18.5%) |
+| UDHAM SINGH NAGAR (`udham-singh-nagar.json`) | 2,641 | 35 (1.3%) |
+| TEHRI GARHWAL (`tehri-garhwal.json`) | 2,602 | 17 (0.7%) |
+| ALMORA (`almora.json`) | 2,294 | 139 (6.1%) |
+| NAINITAL (`nainital.json`) | 2,186 | 86 (3.9%) |
+| PITHORAGARH (`pithoragarh.json`) | 2,016 | 252 (12.5%) |
+| CHAMOLI (`chamoli.json`) | 1,801 | 439 (24.4%) |
+| UTTARKASHI (`uttarkashi.json`) | 1,449 | 501 (34.6%) |
+| RUDRAPRAYAG (`rudraprayag.json`) | 1,042 | 293 (28.1%) |
+| BAGESHWAR (`bageshwar.json`) | 1,000 | 605 (60.5%) |
+| CHAMPAWAT (`champawat.json`) | 877 | 245 (27.9%) |
 
 ## Schema
 
-Every record follows the same schema as the rest of the dataset — see the [main README](../README.md#school-record-schema) for the full field list.
+Every record follows the same schema as the rest of the dataset — see the [main README](../../README.md#school-record-schema) for the full field list.
 
 ## Licence & citation
 

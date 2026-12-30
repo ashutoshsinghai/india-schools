@@ -6,11 +6,15 @@ School-level data for **PUDUCHERRY** — one file per district, inside a zip.
 
 ## At a glance
 
-| Districts | Schools | With valid lat/lng | Zip size |
-|---:|---:|---:|---:|
-| 4 | 864 | 772 (89.35%) | 0.1 MB |
+| Districts | Schools | With valid lat/lng |
+|---:|---:|---:|
+| 4 | 871 | 778 (89.32%) |
 
-## Download
+## Sample
+
+[`sample.json`](sample.json) — 9 real records from this state (3 schools × 3 districts). Browse it in the repo without downloading the full zip.
+
+## Full download
 
 ```bash
 curl -L -o puducherry.zip \
@@ -18,30 +22,30 @@ curl -L -o puducherry.zip \
 unzip puducherry.zip
 ```
 
-After unzipping:
+After unzipping, the tree is:
 
 ```
-puducherry/
-  karaikal.json   # 189 schools
-  mahe.json   # 34 schools
-  pondicherry.json   # 604 schools
-  … (1 more district files)
+states/puducherry/
+  pondicherry.json   # 607 schools
+  karaikal.json   # 191 schools
+  yanam.json   # 37 schools
+  … (1 more files)
 ```
 
-**SHA-256:** `7d1475a6c0efe18566dabf0a212ce4a4756896a7ed20e1dad4e604baa9a301d1`
 
-## Districts in this file
+> This state's file also includes **7** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
-| PONDICHERRY (`pondicherry.json`) | 604 | 535 (88.6%) |
-| KARAIKAL (`karaikal.json`) | 189 | 171 (90.5%) |
+| PONDICHERRY (`pondicherry.json`) | 607 | 537 (88.5%) |
+| KARAIKAL (`karaikal.json`) | 191 | 173 (90.6%) |
 | YANAM (`yanam.json`) | 37 | 36 (97.3%) |
-| MAHE (`mahe.json`) | 34 | 30 (88.2%) |
+| MAHE (`mahe.json`) | 36 | 32 (88.9%) |
 
 ## Schema
 
-Every record follows the same schema as the rest of the dataset — see the [main README](../README.md#school-record-schema) for the full field list.
+Every record follows the same schema as the rest of the dataset — see the [main README](../../README.md#school-record-schema) for the full field list.
 
 ## Licence & citation
 

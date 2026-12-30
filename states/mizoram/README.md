@@ -6,11 +6,15 @@ School-level data for **MIZORAM** — one file per district, inside a zip.
 
 ## At a glance
 
-| Districts | Schools | With valid lat/lng | Zip size |
-|---:|---:|---:|---:|
-| 11 | 4,343 | 2,619 (60.30%) | 0.4 MB |
+| Districts | Schools | With valid lat/lng |
+|---:|---:|---:|
+| 11 | 4,355 | 2,629 (60.37%) |
 
-## Download
+## Sample
+
+[`sample.json`](sample.json) — 9 real records from this state (3 schools × 3 districts). Browse it in the repo without downloading the full zip.
+
+## Full download
 
 ```bash
 curl -L -o mizoram.zip \
@@ -18,37 +22,37 @@ curl -L -o mizoram.zip \
 unzip mizoram.zip
 ```
 
-After unzipping:
+After unzipping, the tree is:
 
 ```
-mizoram/
-  aizawl.json   # 1,029 schools
-  champhai.json   # 286 schools
-  hnahthial.json   # 154 schools
-  … (8 more district files)
+states/mizoram/
+  aizawl.json   # 1,032 schools
+  lunglei.json   # 631 schools
+  lawngtlai.json   # 626 schools
+  … (8 more files)
 ```
 
-**SHA-256:** `f7ce7770b8561f51cffcda6f9463e298587333cafd0db3a6b2141dac088bdae3`
 
-## Districts in this file
+> This state's file also includes **12** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
-| AIZAWL (`aizawl.json`) | 1,029 | 859 (83.5%) |
-| LUNGLEI (`lunglei.json`) | 629 | 321 (51.0%) |
-| LAWNGTLAI (`lawngtlai.json`) | 624 | 340 (54.5%) |
-| MAMIT (`mamit.json`) | 405 | 181 (44.7%) |
-| KOLASIB (`kolasib.json`) | 313 | 284 (90.7%) |
-| CHAMPHAI (`champhai.json`) | 286 | 271 (94.8%) |
+| AIZAWL (`aizawl.json`) | 1,032 | 861 (83.4%) |
+| LUNGLEI (`lunglei.json`) | 631 | 322 (51.0%) |
+| LAWNGTLAI (`lawngtlai.json`) | 626 | 342 (54.6%) |
+| MAMIT (`mamit.json`) | 406 | 182 (44.8%) |
+| KOLASIB (`kolasib.json`) | 314 | 285 (90.8%) |
+| CHAMPHAI (`champhai.json`) | 287 | 272 (94.8%) |
 | SIAHA (`siaha.json`) | 284 | 37 (13.0%) |
-| SERCHHIP (`serchhip.json`) | 253 | 160 (63.2%) |
+| SERCHHIP (`serchhip.json`) | 254 | 161 (63.4%) |
 | SAITUAL (`saitual.json`) | 218 | 63 (28.9%) |
 | HNAHTHIAL (`hnahthial.json`) | 154 | 36 (23.4%) |
-| KHAWZAWL (`khawzawl.json`) | 148 | 67 (45.3%) |
+| KHAWZAWL (`khawzawl.json`) | 149 | 68 (45.6%) |
 
 ## Schema
 
-Every record follows the same schema as the rest of the dataset — see the [main README](../README.md#school-record-schema) for the full field list.
+Every record follows the same schema as the rest of the dataset — see the [main README](../../README.md#school-record-schema) for the full field list.
 
 ## Licence & citation
 

@@ -6,11 +6,15 @@ School-level data for **MEGHALAYA** — one file per district, inside a zip.
 
 ## At a glance
 
-| Districts | Schools | With valid lat/lng | Zip size |
-|---:|---:|---:|---:|
-| 12 | 15,702 | 20 (0.13%) | 1.5 MB |
+| Districts | Schools | With valid lat/lng |
+|---:|---:|---:|
+| 12 | 15,723 | 39 (0.25%) |
 
-## Download
+## Sample
+
+[`sample.json`](sample.json) — 9 real records from this state (3 schools × 3 districts). Browse it in the repo without downloading the full zip.
+
+## Full download
 
 ```bash
 curl -L -o meghalaya.zip \
@@ -18,38 +22,38 @@ curl -L -o meghalaya.zip \
 unzip meghalaya.zip
 ```
 
-After unzipping:
+After unzipping, the tree is:
 
 ```
-meghalaya/
-  east-garo-hills.json   # 806 schools
-  east-jaintia-hills.json   # 728 schools
-  east-khasi-hills.json   # 3,054 schools
-  … (9 more district files)
+states/meghalaya/
+  east-khasi-hills.json   # 3,062 schools
+  west-garo-hills.json   # 2,494 schools
+  ri-bhoi.json   # 1,378 schools
+  … (9 more files)
 ```
 
-**SHA-256:** `516cbbeaf8116bde5c2a3780d58be119f2aae119eabd904f5f490cf82120a09b`
 
-## Districts in this file
+> This state's file also includes **21** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
-| EAST KHASI HILLS (`east-khasi-hills.json`) | 3,054 | 0 (0.0%) |
-| WEST GARO HILLS (`west-garo-hills.json`) | 2,491 | 2 (0.1%) |
-| RI BHOI (`ri-bhoi.json`) | 1,375 | 0 (0.0%) |
-| WEST JAINTIA HILLS (`west-jaintia-hills.json`) | 1,305 | 0 (0.0%) |
-| WEST KHASI HILLS (`west-khasi-hills.json`) | 1,257 | 0 (0.0%) |
-| SOUTH GARO HILLS (`south-garo-hills.json`) | 1,131 | 0 (0.0%) |
-| SOUTH WEST KHASI HILLS (`south-west-khasi-hills.json`) | 1,065 | 0 (0.0%) |
+| EAST KHASI HILLS (`east-khasi-hills.json`) | 3,062 | 7 (0.2%) |
+| WEST GARO HILLS (`west-garo-hills.json`) | 2,494 | 5 (0.2%) |
+| RI BHOI (`ri-bhoi.json`) | 1,378 | 2 (0.1%) |
+| WEST JAINTIA HILLS (`west-jaintia-hills.json`) | 1,306 | 1 (0.1%) |
+| WEST KHASI HILLS (`west-khasi-hills.json`) | 1,258 | 1 (0.1%) |
+| SOUTH GARO HILLS (`south-garo-hills.json`) | 1,132 | 1 (0.1%) |
+| SOUTH WEST KHASI HILLS (`south-west-khasi-hills.json`) | 1,066 | 1 (0.1%) |
 | NORTH GARO HILLS (`north-garo-hills.json`) | 916 | 3 (0.3%) |
-| SOUTH WEST GARO HILLS (`south-west-garo-hills.json`) | 889 | 0 (0.0%) |
-| EAST GARO HILLS (`east-garo-hills.json`) | 806 | 7 (0.9%) |
-| EAST JAINTIA HILLS (`east-jaintia-hills.json`) | 728 | 4 (0.5%) |
+| SOUTH WEST GARO HILLS (`south-west-garo-hills.json`) | 890 | 1 (0.1%) |
+| EAST GARO HILLS (`east-garo-hills.json`) | 807 | 8 (1.0%) |
+| EAST JAINTIA HILLS (`east-jaintia-hills.json`) | 729 | 5 (0.7%) |
 | EASTERN WEST KHASI HILLS (`eastern-west-khasi-hills.json`) | 685 | 4 (0.6%) |
 
 ## Schema
 
-Every record follows the same schema as the rest of the dataset — see the [main README](../README.md#school-record-schema) for the full field list.
+Every record follows the same schema as the rest of the dataset — see the [main README](../../README.md#school-record-schema) for the full field list.
 
 ## Licence & citation
 

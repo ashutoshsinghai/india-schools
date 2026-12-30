@@ -6,11 +6,15 @@ School-level data for **GOA** — one file per district, inside a zip.
 
 ## At a glance
 
-| Districts | Schools | With valid lat/lng | Zip size |
-|---:|---:|---:|---:|
-| 3 | 1,511 | 653 (43.22%) | 0.2 MB |
+| Districts | Schools | With valid lat/lng |
+|---:|---:|---:|
+| 3 | 1,519 | 660 (43.45%) |
 
-## Download
+## Sample
+
+[`sample.json`](sample.json) — 9 real records from this state (3 schools × 3 districts). Browse it in the repo without downloading the full zip.
+
+## Full download
 
 ```bash
 curl -L -o goa.zip \
@@ -18,28 +22,28 @@ curl -L -o goa.zip \
 unzip goa.zip
 ```
 
-After unzipping:
+After unzipping, the tree is:
 
 ```
-goa/
-  kushavati.json   # 258 schools
-  north-goa.json   # 749 schools
-  south-goa.json   # 504 schools
+states/goa/
+  north-goa.json   # 751 schools
+  south-goa.json   # 509 schools
+  kushavati.json   # 259 schools
 ```
 
-**SHA-256:** `c715e2409044bdea6fab0b3591924a4c48b6a126ee6ea567f820c9141af2cf0e`
 
-## Districts in this file
+> This state's file also includes **8** schools from central education societies (KVs, NVs, IAF-EC, Navy) that are physically located in this state, so you get a complete geographic picture. The same records also appear canonically under [networks/](../../networks/).
+## Districts in this state
 
 | District | Schools | With valid lat/lng |
 |---|---:|---:|
-| NORTH GOA (`north-goa.json`) | 749 | 369 (49.3%) |
-| SOUTH GOA (`south-goa.json`) | 504 | 126 (25.0%) |
-| KUSHAVATI (`kushavati.json`) | 258 | 158 (61.2%) |
+| NORTH GOA (`north-goa.json`) | 751 | 371 (49.4%) |
+| SOUTH GOA (`south-goa.json`) | 509 | 130 (25.5%) |
+| KUSHAVATI (`kushavati.json`) | 259 | 159 (61.4%) |
 
 ## Schema
 
-Every record follows the same schema as the rest of the dataset — see the [main README](../README.md#school-record-schema) for the full field list.
+Every record follows the same schema as the rest of the dataset — see the [main README](../../README.md#school-record-schema) for the full field list.
 
 ## Licence & citation
 
