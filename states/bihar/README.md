@@ -16,6 +16,10 @@ School-level data for **BIHAR** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `bihar.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/bihar.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o bihar.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/bihar.zip

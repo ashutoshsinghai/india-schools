@@ -16,6 +16,10 @@ School-level data for **KENDRIYA VIDYALAYA SANGHATHAN** — one file per region,
 
 ## Full download
 
+**[⬇ Download `kendriya-vidyalaya-sanghathan.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/kendriya-vidyalaya-sanghathan.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o kendriya-vidyalaya-sanghathan.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/kendriya-vidyalaya-sanghathan.zip

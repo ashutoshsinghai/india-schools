@@ -16,6 +16,10 @@ School-level data for **HIMACHAL PRADESH** — one file per district, inside a z
 
 ## Full download
 
+**[⬇ Download `himachal-pradesh.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/himachal-pradesh.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o himachal-pradesh.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/himachal-pradesh.zip

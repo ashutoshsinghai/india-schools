@@ -16,6 +16,10 @@ School-level data for **PUNJAB** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `punjab.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/punjab.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o punjab.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/punjab.zip

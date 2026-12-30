@@ -16,6 +16,10 @@ School-level data for **ANDAMAN & NICOBAR ISLANDS** — one file per district, i
 
 ## Full download
 
+**[⬇ Download `andaman-nicobar-islands.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/andaman-nicobar-islands.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o andaman-nicobar-islands.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/andaman-nicobar-islands.zip

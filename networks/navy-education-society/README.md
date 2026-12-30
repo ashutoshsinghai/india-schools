@@ -16,6 +16,10 @@ School-level data for **NAVY EDUCATION SOCIETY** — one file per region, inside
 
 ## Full download
 
+**[⬇ Download `navy-education-society.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/navy-education-society.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o navy-education-society.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/navy-education-society.zip

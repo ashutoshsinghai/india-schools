@@ -16,6 +16,10 @@ School-level data for **KERALA** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `kerala.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/kerala.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o kerala.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/kerala.zip

@@ -16,6 +16,10 @@ School-level data for **WEST BENGAL** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `west-bengal.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/west-bengal.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o west-bengal.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/west-bengal.zip

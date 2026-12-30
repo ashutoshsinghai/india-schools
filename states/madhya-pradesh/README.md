@@ -16,6 +16,10 @@ School-level data for **MADHYA PRADESH** — one file per district, inside a zip
 
 ## Full download
 
+**[⬇ Download `madhya-pradesh.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/madhya-pradesh.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o madhya-pradesh.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/madhya-pradesh.zip

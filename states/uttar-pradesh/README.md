@@ -16,6 +16,10 @@ School-level data for **UTTAR PRADESH** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `uttar-pradesh.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/uttar-pradesh.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o uttar-pradesh.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/uttar-pradesh.zip

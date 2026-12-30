@@ -16,6 +16,10 @@ School-level data for **TELANGANA** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `telangana.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/telangana.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o telangana.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/telangana.zip

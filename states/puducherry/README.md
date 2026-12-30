@@ -16,6 +16,10 @@ School-level data for **PUDUCHERRY** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `puducherry.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/puducherry.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o puducherry.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/puducherry.zip

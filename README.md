@@ -36,7 +36,7 @@ Two tiers per release:
 | All-India | `india-schools-all.zip` | You want the whole country in one shot |
 | Per state | `<state-slug>.zip`, e.g. `karnataka.zip` | You only need one state — from a few MB to ~60 MB |
 
-**One state:**
+**One state** — pick from the [States](#states) list below, then click the download link in that state's README (every state folder has one). Or via command line:
 
 ```bash
 curl -L -o karnataka.zip \
@@ -44,7 +44,7 @@ curl -L -o karnataka.zip \
 unzip karnataka.zip
 ```
 
-**Everything:**
+**Everything** — **[⬇ Download `india-schools-all.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/india-schools-all.zip)** (~193 MB). Or via command line:
 
 ```bash
 curl -L -o india-schools-all.zip \

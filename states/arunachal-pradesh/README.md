@@ -16,6 +16,10 @@ School-level data for **ARUNACHAL PRADESH** — one file per district, inside a 
 
 ## Full download
 
+**[⬇ Download `arunachal-pradesh.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/arunachal-pradesh.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o arunachal-pradesh.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/arunachal-pradesh.zip

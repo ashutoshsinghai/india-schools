@@ -16,6 +16,10 @@ School-level data for **ODISHA** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `odisha.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/odisha.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o odisha.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/odisha.zip

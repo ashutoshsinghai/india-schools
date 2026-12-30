@@ -16,6 +16,10 @@ School-level data for **SIKKIM** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `sikkim.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/sikkim.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o sikkim.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/sikkim.zip

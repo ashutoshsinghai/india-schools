@@ -16,6 +16,10 @@ School-level data for **RAJASTHAN** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `rajasthan.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/rajasthan.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o rajasthan.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/rajasthan.zip

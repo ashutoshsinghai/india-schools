@@ -16,6 +16,10 @@ School-level data for **GOA** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `goa.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/goa.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o goa.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/goa.zip

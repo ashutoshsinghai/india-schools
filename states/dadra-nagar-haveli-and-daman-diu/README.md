@@ -16,6 +16,10 @@ School-level data for **DADRA & NAGAR HAVELI AND DAMAN & DIU** — one file per 
 
 ## Full download
 
+**[⬇ Download `dadra-nagar-haveli-and-daman-diu.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/dadra-nagar-haveli-and-daman-diu.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o dadra-nagar-haveli-and-daman-diu.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/dadra-nagar-haveli-and-daman-diu.zip

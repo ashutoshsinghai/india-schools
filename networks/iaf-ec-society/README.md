@@ -16,6 +16,10 @@ School-level data for **IAF EC SOCIETY** — one file per region, inside a zip.
 
 ## Full download
 
+**[⬇ Download `iaf-ec-society.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/iaf-ec-society.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o iaf-ec-society.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/iaf-ec-society.zip

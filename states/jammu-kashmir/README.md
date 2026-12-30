@@ -16,6 +16,10 @@ School-level data for **JAMMU & KASHMIR** — one file per district, inside a zi
 
 ## Full download
 
+**[⬇ Download `jammu-kashmir.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/jammu-kashmir.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o jammu-kashmir.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/jammu-kashmir.zip

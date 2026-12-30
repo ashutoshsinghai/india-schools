@@ -16,6 +16,10 @@ School-level data for **NAVODAYA VIDYALAYA SAMITI** — one file per region, ins
 
 ## Full download
 
+**[⬇ Download `navodaya-vidyalaya-samiti.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/navodaya-vidyalaya-samiti.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o navodaya-vidyalaya-samiti.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/navodaya-vidyalaya-samiti.zip

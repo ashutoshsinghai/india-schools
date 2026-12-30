@@ -16,6 +16,10 @@ School-level data for **DELHI** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `delhi.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/delhi.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o delhi.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/delhi.zip

@@ -16,6 +16,10 @@ School-level data for **MIZORAM** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `mizoram.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/mizoram.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o mizoram.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/mizoram.zip

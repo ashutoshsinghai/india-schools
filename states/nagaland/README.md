@@ -16,6 +16,10 @@ School-level data for **NAGALAND** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `nagaland.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/nagaland.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o nagaland.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/nagaland.zip

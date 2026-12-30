@@ -16,6 +16,10 @@ School-level data for **ANDHRA PRADESH** — one file per district, inside a zip
 
 ## Full download
 
+**[⬇ Download `andhra-pradesh.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/andhra-pradesh.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o andhra-pradesh.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/andhra-pradesh.zip

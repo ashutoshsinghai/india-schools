@@ -16,6 +16,10 @@ School-level data for **LADAKH** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `ladakh.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/ladakh.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o ladakh.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/ladakh.zip

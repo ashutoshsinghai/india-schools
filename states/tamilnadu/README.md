@@ -16,6 +16,10 @@ School-level data for **TAMILNADU** — one file per district, inside a zip.
 
 ## Full download
 
+**[⬇ Download `tamilnadu.zip` direct](https://github.com/ashutoshsinghai/india-schools/releases/latest/download/tamilnadu.zip)** — click to download the full zip from the latest release.
+
+Or via the command line:
+
 ```bash
 curl -L -o tamilnadu.zip \
   https://github.com/ashutoshsinghai/india-schools/releases/latest/download/tamilnadu.zip
